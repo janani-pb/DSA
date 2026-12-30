@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/janani-pb/DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/janani-pb/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/janani-pb/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/janani-pb/DSA/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/janani-pb/DSA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/janani-pb/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/janani-pb/DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/janani-pb/DSA/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/janani-pb/DSA/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/janani-pb/DSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/janani-pb/DSA/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/janani-pb/DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/janani-pb/DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/janani-pb/DSA/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/janani-pb/DSA/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/janani-pb/DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/janani-pb/DSA/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/janani-pb/DSA/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -637,4 +640,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/janani-pb/DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0879-profitable-schemes](https://github.com/janani-pb/DSA/tree/main/0879-profitable-schemes/) | Hard |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/janani-pb/DSA/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 <!---LeetCode Topics End-->
